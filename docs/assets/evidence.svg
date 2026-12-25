@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" font-family="system-ui,sans-serif">
+<title>Sharpe ratio of 101 strategies with their effect planted and without it</title>
+<style>.bg{fill:#fff}.ink{fill:#191919}.mute{fill:#666}.grid{stroke:#e4e4e4}.zero{stroke:#666}.a{fill:#257de0}.b{fill:#f47230}
+.stem{stroke:#257de0;stroke-opacity:.25}.ring{stroke:#fff}
+@media(prefers-color-scheme:dark){.bg{fill:#191919}.ink{fill:#efefef}.mute{fill:#9c9c9c}.grid{stroke:#333}.zero{stroke:#9c9c9c}
+.a{fill:#338ced}.b{fill:#e76624}.stem{stroke:#338ced}.ring{stroke:#191919}}</style>
+<rect class="bg" width="1200" height="470" rx="8"/>
+<text class="ink" x="20" y="30" font-size="19" font-weight="600">99 of 101 strategies earn when their effect exists, and nothing when it does not</text>
+<circle class="a" cx="26" cy="50" r="5"/><text class="mute" x="38" y="55" font-size="14">Effect planted, after costs</text>
+<circle class="b" cx="236" cy="50" r="5"/><text class="mute" x="248" y="55" font-size="14">Placebo: same random shocks, no effect</text>
+<text class="mute" x="1184" y="55" font-size="14" text-anchor="end">Sharpe ratio, synthetic markets, 24 x 10 years each</text>
+<line class="grid" x1="52" x2="1184" y1="400.0" y2="400.0"/><text class="mute" x="42" y="405.0" font-size="13" text-anchor="end">-1</text>
+<line class="zero" x1="52" x2="1184" y1="353.4" y2="353.4"/><text class="mute" x="42" y="358.4" font-size="13" text-anchor="end">0</text>
+<line class="grid" x1="52" x2="1184" y1="306.9" y2="306.9"/><text class="mute" x="42" y="311.9" font-size="13" text-anchor="end">1</text>
+<line class="grid" x1="52" x2="1184" y1="260.3" y2="260.3"/><text class="mute" x="42" y="265.3" font-size="13" text-anchor="end">2</text>
+<line class="grid" x1="52" x2="1184" y1="213.7" y2="213.7"/><text class="mute" x="42" y="218.7" font-size="13" text-anchor="end">3</text>
+<line class="grid" x1="52" x2="1184" y1="167.1" y2="167.1"/><text class="mute" x="42" y="172.1" font-size="13" text-anchor="end">4</text>
+<line class="grid" x1="52" x2="1184" y1="120.6" y2="120.6"/><text class="mute" x="42" y="125.6" font-size="13" text-anchor="end">5</text>
+<line class="grid" x1="52" x2="1184" y1="74.0" y2="74.0"/><text class="mute" x="42" y="79.0" font-size="13" text-anchor="end">6</text>
+<line class="stem" x1="57.0" x2="57.0" y1="353.4" y2="299.9" stroke-width="2"/>
+<line class="stem" x1="67.0" x2="67.0" y1="353.4" y2="291.6" stroke-width="2"/>
+<line class="stem" x1="77.0" x2="77.0" y1="353.4" y2="294.2" stroke-width="2"/>
+<line class="stem" x1="87.1" x2="87.1" y1="353.4" y2="288.9" stroke-width="2"/>
+<line class="stem" x1="97.1" x2="97.1" y1="353.4" y2="285.9" stroke-width="2"/>
+<line class="stem" x1="107.1" x2="107.1" y1="353.4" y2="327.8" stroke-width="2"/>
+<line class="stem" x1="117.1" x2="117.1" y1="353.4" y2="329.2" stroke-width="2"/>
+<line class="stem" x1="127.1" x2="127.1" y1="353.4" y2="291.3" stroke-width="2"/>
+<line class="stem" x1="137.2" x2="137.2" y1="353.4" y2="291.3" stroke-width="2"/>
+<line class="stem" x1="147.2" x2="147.2" y1="353.4" y2="328.6" stroke-width="2"/>
+<line class="stem" x1="157.2" x2="157.2" y1="353.4" y2="290.8" stroke-width="2"/>
+<line class="stem" x1="167.2" x2="167.2" y1="353.4" y2="287.7" stroke-width="2"/>
+<line class="stem" x1="177.2" x2="177.2" y1="353.4" y2="294.5" stroke-width="2"/>
+<line class="stem" x1="187.2" x2="187.2" y1="353.4" y2="293.0" stroke-width="2"/>
+<text class="mute" x="122" y="426" font-size="13" text-anchor="middle">Trend</text>
+<line class="stem" x1="209.3" x2="209.3" y1="353.4" y2="306.3" stroke-width="2"/>
+<line class="stem" x1="219.3" x2="219.3" y1="353.4" y2="294.8" stroke-width="2"/>
+<line class="stem" x1="229.3" x2="229.3" y1="353.4" y2="326.4" stroke-width="2"/>
+<line class="stem" x1="239.3" x2="239.3" y1="353.4" y2="265.4" stroke-width="2"/>
+<line class="stem" x1="249.3" x2="249.3" y1="353.4" y2="314.1" stroke-width="2"/>
+<line class="stem" x1="259.4" x2="259.4" y1="353.4" y2="312.5" stroke-width="2"/>
+<line class="stem" x1="269.4" x2="269.4" y1="353.4" y2="320.8" stroke-width="2"/>
+<line class="stem" x1="279.4" x2="279.4" y1="353.4" y2="308.4" stroke-width="2"/>
+<line class="stem" x1="289.4" x2="289.4" y1="353.4" y2="321.7" stroke-width="2"/>
+<line class="stem" x1="299.4" x2="299.4" y1="353.4" y2="259.1" stroke-width="2"/>
+<line class="stem" x1="309.5" x2="309.5" y1="353.4" y2="339.1" stroke-width="2"/>
+<line class="stem" x1="319.5" x2="319.5" y1="353.4" y2="306.5" stroke-width="2"/>
+<text class="mute" x="264" y="426" font-size="13" text-anchor="middle">Momentum</text>
+<line class="stem" x1="341.5" x2="341.5" y1="353.4" y2="324.0" stroke-width="2"/>
+<line class="stem" x1="351.5" x2="351.5" y1="353.4" y2="348.3" stroke-width="2"/>
+<line class="stem" x1="361.5" x2="361.5" y1="353.4" y2="349.7" stroke-width="2"/>
+<line class="stem" x1="371.6" x2="371.6" y1="353.4" y2="324.2" stroke-width="2"/>
+<line class="stem" x1="381.6" x2="381.6" y1="353.4" y2="316.6" stroke-width="2"/>
+<line class="stem" x1="391.6" x2="391.6" y1="353.4" y2="312.4" stroke-width="2"/>
+<line class="stem" x1="401.6" x2="401.6" y1="353.4" y2="349.9" stroke-width="2"/>
+<line class="stem" x1="411.6" x2="411.6" y1="353.4" y2="252.1" stroke-width="2"/>
+<line class="stem" x1="421.7" x2="421.7" y1="353.4" y2="349.9" stroke-width="2"/>
+<line class="stem" x1="431.7" x2="431.7" y1="353.4" y2="330.7" stroke-width="2"/>
+<line class="stem" x1="441.7" x2="441.7" y1="353.4" y2="306.0" stroke-width="2"/>
+<line class="stem" x1="451.7" x2="451.7" y1="353.4" y2="324.9" stroke-width="2"/>
+<text class="mute" x="397" y="426" font-size="13" text-anchor="middle">Reversion</text>
+<line class="stem" x1="473.7" x2="473.7" y1="353.4" y2="292.4" stroke-width="2"/>
+<line class="stem" x1="483.8" x2="483.8" y1="353.4" y2="118.3" stroke-width="2"/>
+<line class="stem" x1="493.8" x2="493.8" y1="353.4" y2="225.4" stroke-width="2"/>
+<line class="stem" x1="503.8" x2="503.8" y1="353.4" y2="298.8" stroke-width="2"/>
+<line class="stem" x1="513.8" x2="513.8" y1="353.4" y2="82.6" stroke-width="2"/>
+<line class="stem" x1="523.8" x2="523.8" y1="353.4" y2="326.6" stroke-width="2"/>
+<line class="stem" x1="533.9" x2="533.9" y1="353.4" y2="309.1" stroke-width="2"/>
+<line class="stem" x1="543.9" x2="543.9" y1="353.4" y2="242.8" stroke-width="2"/>
+<line class="stem" x1="553.9" x2="553.9" y1="353.4" y2="312.7" stroke-width="2"/>
+<text class="mute" x="514" y="426" font-size="13" text-anchor="middle">Stat arb</text>
+<line class="stem" x1="575.9" x2="575.9" y1="353.4" y2="336.8" stroke-width="2"/>
+<line class="stem" x1="585.9" x2="585.9" y1="353.4" y2="294.6" stroke-width="2"/>
+<line class="stem" x1="596.0" x2="596.0" y1="353.4" y2="337.0" stroke-width="2"/>
+<line class="stem" x1="606.0" x2="606.0" y1="353.4" y2="340.4" stroke-width="2"/>
+<line class="stem" x1="616.0" x2="616.0" y1="353.4" y2="333.2" stroke-width="2"/>
+<line class="stem" x1="626.0" x2="626.0" y1="353.4" y2="297.4" stroke-width="2"/>
+<line class="stem" x1="636.0" x2="636.0" y1="353.4" y2="332.8" stroke-width="2"/>
+<line class="stem" x1="646.0" x2="646.0" y1="353.4" y2="325.2" stroke-width="2"/>
+<line class="stem" x1="656.1" x2="656.1" y1="353.4" y2="348.8" stroke-width="2"/>
+<text class="mute" x="616" y="426" font-size="13" text-anchor="middle">Rates</text>
+<line class="stem" x1="678.1" x2="678.1" y1="353.4" y2="318.0" stroke-width="2"/>
+<line class="stem" x1="688.1" x2="688.1" y1="353.4" y2="311.1" stroke-width="2"/>
+<line class="stem" x1="698.1" x2="698.1" y1="353.4" y2="301.2" stroke-width="2"/>
+<line class="stem" x1="708.2" x2="708.2" y1="353.4" y2="305.3" stroke-width="2"/>
+<line class="stem" x1="718.2" x2="718.2" y1="353.4" y2="306.9" stroke-width="2"/>
+<line class="stem" x1="728.2" x2="728.2" y1="353.4" y2="331.9" stroke-width="2"/>
+<line class="stem" x1="738.2" x2="738.2" y1="353.4" y2="337.0" stroke-width="2"/>
+<line class="stem" x1="748.2" x2="748.2" y1="353.4" y2="302.6" stroke-width="2"/>
+<line class="stem" x1="758.2" x2="758.2" y1="353.4" y2="310.7" stroke-width="2"/>
+<text class="mute" x="718" y="426" font-size="13" text-anchor="middle">Volatility</text>
+<line class="stem" x1="780.3" x2="780.3" y1="353.4" y2="303.7" stroke-width="2"/>
+<line class="stem" x1="790.3" x2="790.3" y1="353.4" y2="352.4" stroke-width="2"/>
+<line class="stem" x1="800.3" x2="800.3" y1="353.4" y2="320.3" stroke-width="2"/>
+<line class="stem" x1="810.3" x2="810.3" y1="353.4" y2="333.6" stroke-width="2"/>
+<line class="stem" x1="820.4" x2="820.4" y1="353.4" y2="270.2" stroke-width="2"/>
+<line class="stem" x1="830.4" x2="830.4" y1="353.4" y2="337.6" stroke-width="2"/>
+<line class="stem" x1="840.4" x2="840.4" y1="353.4" y2="294.3" stroke-width="2"/>
+<line class="stem" x1="850.4" x2="850.4" y1="353.4" y2="333.0" stroke-width="2"/>
+<text class="mute" x="815" y="426" font-size="13" text-anchor="middle">Options</text>
+<line class="stem" x1="872.4" x2="872.4" y1="353.4" y2="286.8" stroke-width="2"/>
+<line class="stem" x1="882.5" x2="882.5" y1="353.4" y2="316.8" stroke-width="2"/>
+<line class="stem" x1="892.5" x2="892.5" y1="353.4" y2="296.4" stroke-width="2"/>
+<line class="stem" x1="902.5" x2="902.5" y1="353.4" y2="284.4" stroke-width="2"/>
+<line class="stem" x1="912.5" x2="912.5" y1="353.4" y2="298.4" stroke-width="2"/>
+<line class="stem" x1="922.5" x2="922.5" y1="353.4" y2="271.3" stroke-width="2"/>
+<line class="stem" x1="932.6" x2="932.6" y1="353.4" y2="256.7" stroke-width="2"/>
+<line class="stem" x1="942.6" x2="942.6" y1="353.4" y2="291.4" stroke-width="2"/>
+<line class="stem" x1="952.6" x2="952.6" y1="353.4" y2="310.9" stroke-width="2"/>
+<text class="mute" x="913" y="426" font-size="13" text-anchor="middle">Seasonal</text>
+<line class="stem" x1="974.6" x2="974.6" y1="353.4" y2="309.8" stroke-width="2"/>
+<line class="stem" x1="984.6" x2="984.6" y1="353.4" y2="307.3" stroke-width="2"/>
+<line class="stem" x1="994.7" x2="994.7" y1="353.4" y2="329.2" stroke-width="2"/>
+<line class="stem" x1="1004.7" x2="1004.7" y1="353.4" y2="300.4" stroke-width="2"/>
+<line class="stem" x1="1014.7" x2="1014.7" y1="353.4" y2="295.2" stroke-width="2"/>
+<line class="stem" x1="1024.7" x2="1024.7" y1="353.4" y2="323.3" stroke-width="2"/>
+<line class="stem" x1="1034.7" x2="1034.7" y1="353.4" y2="309.3" stroke-width="2"/>
+<line class="stem" x1="1044.8" x2="1044.8" y1="353.4" y2="327.4" stroke-width="2"/>
+<line class="stem" x1="1054.8" x2="1054.8" y1="353.4" y2="311.5" stroke-width="2"/>
+<text class="mute" x="1015" y="426" font-size="13" text-anchor="middle">Allocation</text>
+<line class="stem" x1="1076.8" x2="1076.8" y1="353.4" y2="323.6" stroke-width="2"/>
+<line class="stem" x1="1086.8" x2="1086.8" y1="353.4" y2="343.0" stroke-width="2"/>
+<line class="stem" x1="1096.8" x2="1096.8" y1="353.4" y2="286.7" stroke-width="2"/>
+<line class="stem" x1="1106.9" x2="1106.9" y1="353.4" y2="272.6" stroke-width="2"/>
+<line class="stem" x1="1116.9" x2="1116.9" y1="353.4" y2="240.7" stroke-width="2"/>
+<line class="stem" x1="1126.9" x2="1126.9" y1="353.4" y2="302.4" stroke-width="2"/>
+<text class="mute" x="1102" y="426" font-size="13" text-anchor="middle">Crypto</text>
+<line class="stem" x1="1148.9" x2="1148.9" y1="353.4" y2="325.4" stroke-width="2"/>
+<line class="stem" x1="1159.0" x2="1159.0" y1="353.4" y2="309.8" stroke-width="2"/>
+<line class="stem" x1="1169.0" x2="1169.0" y1="353.4" y2="350.7" stroke-width="2"/>
+<line class="stem" x1="1179.0" x2="1179.0" y1="353.4" y2="315.9" stroke-width="2"/>
+<text class="mute" x="1164" y="444" font-size="13" text-anchor="middle">Learning</text>
+<g><title>001 Volatility-scaled time-series momentum: planted 1.15, placebo -0.03</title><circle class="b ring" cx="57.0" cy="355.0" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="57.0" cy="299.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>002 Four-horizon trend vote: planted 1.33, placebo 0.01</title><circle class="b ring" cx="67.0" cy="353.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="67.0" cy="291.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>003 EWMA crossover ladder: planted 1.27, placebo 0.03</title><circle class="b ring" cx="77.0" cy="351.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="77.0" cy="294.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>004 Donchian channel ensemble: planted 1.39, placebo 0.12</title><circle class="b ring" cx="87.1" cy="347.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="87.1" cy="288.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>005 Trend weighted by path efficiency: planted 1.45, placebo -0.03</title><circle class="b ring" cx="97.1" cy="354.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="97.1" cy="285.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>006 Ten-month moving-average allocation: planted 0.55, placebo -0.03</title><circle class="b ring" cx="107.1" cy="355.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="107.1" cy="327.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>007 Market timer with a dead zone: planted 0.52, placebo -0.02</title><circle class="b ring" cx="117.1" cy="354.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="117.1" cy="329.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>008 Regression-slope trend with a significance filter: planted 1.33, placebo -0.11</title><circle class="b ring" cx="127.1" cy="358.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="127.1" cy="291.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>009 Breakout with a chandelier stop: planted 1.33, placebo -0.09</title><circle class="b ring" cx="137.2" cy="357.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="137.2" cy="291.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>010 Drawdown ladder: planted 0.53, placebo -0.13</title><circle class="b ring" cx="147.2" cy="359.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="147.2" cy="328.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>011 Local-linear-trend Kalman filter: planted 1.35, placebo -0.05</title><circle class="b ring" cx="157.2" cy="355.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="157.2" cy="290.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>012 Trend confirmed by acceleration: planted 1.41, placebo 0.02</title><circle class="b ring" cx="167.2" cy="352.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="167.2" cy="287.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>013 Trend on a volatility clock: planted 1.27, placebo -0.01</title><circle class="b ring" cx="177.2" cy="353.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="177.2" cy="294.5" r="4.5" stroke-width="1.5"/></g>
+<g><title>014 Trend gated by cross-asset agreement: planted 1.30, placebo -0.03</title><circle class="b ring" cx="187.2" cy="355.0" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="187.2" cy="293.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>015 Twelve-minus-one momentum: planted 1.01, placebo 0.04</title><circle class="b ring" cx="209.3" cy="351.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="209.3" cy="306.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>016 Residual momentum: planted 1.26, placebo 0.01</title><circle class="b ring" cx="219.3" cy="352.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="219.3" cy="294.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>017 Sector rotation with an absolute filter: planted 0.58, placebo -0.03</title><circle class="b ring" cx="229.3" cy="354.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="229.3" cy="326.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>018 Country momentum: planted 1.89, placebo -0.09</title><circle class="b ring" cx="239.3" cy="357.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="239.3" cy="265.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>019 Distance to the 52-week high: planted 0.84, placebo -0.05</title><circle class="b ring" cx="249.3" cy="355.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="249.3" cy="314.1" r="4.5" stroke-width="1.5"/></g>
+<g><title>020 Quiet momentum: planted 0.88, placebo 0.08</title><circle class="b ring" cx="259.4" cy="349.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="259.4" cy="312.5" r="4.5" stroke-width="1.5"/></g>
+<g><title>021 Dual momentum: planted 0.70, placebo -0.01</title><circle class="b ring" cx="269.4" cy="353.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="269.4" cy="320.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>022 Momentum with crash control: planted 0.97, placebo 0.08</title><circle class="b ring" cx="279.4" cy="349.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="279.4" cy="308.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>023 Betting against beta: planted 0.68, placebo -0.06</title><circle class="b ring" cx="289.4" cy="356.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="289.4" cy="321.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>024 Style momentum: planted 2.03, placebo -0.02</title><circle class="b ring" cx="299.4" cy="354.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="299.4" cy="259.1" r="4.5" stroke-width="1.5"/></g>
+<g><title>025 Intermediate-horizon momentum: planted 0.31, placebo -0.20</title><circle class="b ring" cx="309.5" cy="362.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="309.5" cy="339.1" r="4.5" stroke-width="1.5"/></g>
+<g><title>026 Rank-stability momentum: planted 1.01, placebo 0.01</title><circle class="b ring" cx="319.5" cy="352.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="319.5" cy="306.5" r="4.5" stroke-width="1.5"/></g>
+<g><title>027 Two-day RSI pullback: planted 0.63, placebo 0.03</title><circle class="b ring" cx="341.5" cy="352.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="341.5" cy="324.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>028 Weekly cross-sectional reversal: planted 0.11, placebo -0.04</title><circle class="b ring" cx="351.5" cy="355.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="351.5" cy="348.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>029 Sector-neutral residual reversal: planted 0.08, placebo 0.04</title><circle class="b ring" cx="361.5" cy="351.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="361.5" cy="349.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>030 Bollinger band re-entry: planted 0.63, placebo -0.05</title><circle class="b ring" cx="371.6" cy="355.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="371.6" cy="324.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>031 Internal bar strength: planted 0.79, placebo -0.00</title><circle class="b ring" cx="381.6" cy="353.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="381.6" cy="316.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>032 Losing-streak bounce: planted 0.88, placebo 0.02</title><circle class="b ring" cx="391.6" cy="352.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="391.6" cy="312.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>033 Overnight-intraday tug of war: planted 0.08, placebo 0.06</title><circle class="b ring" cx="401.6" cy="350.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="401.6" cy="349.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>034 Sector snapback: planted 2.18, placebo -0.04</title><circle class="b ring" cx="411.6" cy="355.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="411.6" cy="252.1" r="4.5" stroke-width="1.5"/></g>
+<g><title>035 Reversal on normal volume: planted 0.08, placebo 0.04</title><circle class="b ring" cx="421.7" cy="351.3" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="421.7" cy="349.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>036 Lottery-stock fade: planted 0.49, placebo 0.04</title><circle class="b ring" cx="431.7" cy="351.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="431.7" cy="330.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>037 Volatility-normalised shock absorber: planted 1.02, placebo 0.05</title><circle class="b ring" cx="441.7" cy="350.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="441.7" cy="306.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>038 Long-horizon country reversal: planted 0.61, placebo 0.10</title><circle class="b ring" cx="451.7" cy="348.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="451.7" cy="324.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>039 Gold-silver ratio: planted 1.31, placebo -0.05</title><circle class="b ring" cx="473.7" cy="355.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="473.7" cy="292.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>040 Distance pairs: planted 5.05, placebo 0.05</title><circle class="b ring" cx="483.8" cy="351.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="483.8" cy="118.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>041 Cointegrated country pairs: planted 2.75, placebo -0.05</title><circle class="b ring" cx="493.8" cy="355.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="493.8" cy="225.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>042 Kalman-filtered size spread: planted 1.17, placebo 0.06</title><circle class="b ring" cx="503.8" cy="350.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="503.8" cy="298.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>043 Eigenportfolio residual reversion: planted 5.82, placebo 0.10</title><circle class="b ring" cx="513.8" cy="348.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="513.8" cy="82.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>044 Oil curve spread: planted 0.58, placebo 0.04</title><circle class="b ring" cx="523.8" cy="351.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="523.8" cy="326.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>045 Credit against its equity hedge: planted 0.95, placebo 0.16</title><circle class="b ring" cx="533.9" cy="346.0" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="533.9" cy="309.1" r="4.5" stroke-width="1.5"/></g>
+<g><title>046 Index triangle: planted 2.38, placebo 0.01</title><circle class="b ring" cx="543.9" cy="352.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="543.9" cy="242.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>047 Gold against real yields: planted 0.88, placebo 0.03</title><circle class="b ring" cx="553.9" cy="352.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="553.9" cy="312.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>048 Carry along the Treasury curve: planted 0.36, placebo -0.02</title><circle class="b ring" cx="575.9" cy="354.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="575.9" cy="336.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>049 Bond trend: planted 1.26, placebo -0.02</title><circle class="b ring" cx="585.9" cy="354.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="585.9" cy="294.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>050 Duration timing: planted 0.35, placebo -0.00</title><circle class="b ring" cx="596.0" cy="353.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="596.0" cy="337.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>051 Credit carry with a trend gate: planted 0.28, placebo -0.02</title><circle class="b ring" cx="606.0" cy="354.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="606.0" cy="340.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>052 Breakeven inflation momentum: planted 0.44, placebo -0.03</title><circle class="b ring" cx="616.0" cy="354.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="616.0" cy="333.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>053 Barbell against bullet: planted 1.20, placebo -0.12</title><circle class="b ring" cx="626.0" cy="358.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="626.0" cy="297.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>054 Country dividend carry: planted 0.44, placebo -0.10</title><circle class="b ring" cx="636.0" cy="357.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="636.0" cy="332.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>055 Bond value and trend: planted 0.61, placebo -0.09</title><circle class="b ring" cx="646.0" cy="357.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="646.0" cy="325.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>056 Income per unit of risk: planted 0.10, placebo 0.01</title><circle class="b ring" cx="656.1" cy="352.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="656.1" cy="348.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>057 Volatility-managed equity: planted 0.76, placebo 0.02</title><circle class="b ring" cx="678.1" cy="352.3" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="678.1" cy="318.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>058 VIX curve carry: planted 0.91, placebo -0.08</title><circle class="b ring" cx="688.1" cy="357.0" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="688.1" cy="311.1" r="4.5" stroke-width="1.5"/></g>
+<g><title>059 Fear-spike buyer: planted 1.12, placebo 0.06</title><circle class="b ring" cx="698.1" cy="350.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="698.1" cy="301.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>060 Variance-premium timer: planted 1.03, placebo 0.00</title><circle class="b ring" cx="708.2" cy="353.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="708.2" cy="305.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>061 Semivariance scaling: planted 1.00, placebo -0.02</title><circle class="b ring" cx="718.2" cy="354.3" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="718.2" cy="306.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>062 Calm sectors: planted 0.46, placebo 0.03</title><circle class="b ring" cx="728.2" cy="352.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="728.2" cy="331.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>063 Range-compression breakout: planted 0.35, placebo 0.10</title><circle class="b ring" cx="738.2" cy="348.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="738.2" cy="337.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>064 Volatility carry with its own insurance: planted 1.09, placebo 0.06</title><circle class="b ring" cx="748.2" cy="350.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="748.2" cy="302.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>065 Correlation brake: planted 0.92, placebo -0.12</title><circle class="b ring" cx="758.2" cy="359.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="758.2" cy="310.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>066 Cash-secured put writing: planted 1.07, placebo 0.13</title><circle class="b ring" cx="780.3" cy="347.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="780.3" cy="303.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>067 Covered calls: planted 0.02, placebo -0.13</title><circle class="b ring" cx="790.3" cy="359.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="790.3" cy="352.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>068 Iron condor: planted 0.71, placebo -0.10</title><circle class="b ring" cx="800.3" cy="358.0" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="800.3" cy="320.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>069 Put spreads only when premium is rich: planted 0.43, placebo 0.07</title><circle class="b ring" cx="810.3" cy="350.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="810.3" cy="333.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>070 Delta-hedged strangle: planted 1.79, placebo 0.04</title><circle class="b ring" cx="820.4" cy="351.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="820.4" cy="270.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>071 Zero-cost style collar: planted 0.34, placebo -0.23</title><circle class="b ring" cx="830.4" cy="364.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="830.4" cy="337.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>072 Put ratio spread: planted 1.27, placebo 0.01</title><circle class="b ring" cx="840.4" cy="352.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="840.4" cy="294.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>073 Skew-harvesting risk reversal: planted 0.44, placebo 0.11</title><circle class="b ring" cx="850.4" cy="348.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="850.4" cy="333.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>074 Turn of the month: planted 1.43, placebo 0.08</title><circle class="b ring" cx="872.4" cy="349.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="872.4" cy="286.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>075 Winter equities, summer bonds: planted 0.79, placebo -0.02</title><circle class="b ring" cx="882.5" cy="354.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="882.5" cy="316.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>076 Pre-holiday session: planted 1.22, placebo -0.04</title><circle class="b ring" cx="892.5" cy="355.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="892.5" cy="296.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>077 Overnight hold: planted 1.48, placebo 0.09</title><circle class="b ring" cx="902.5" cy="349.3" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="902.5" cy="284.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>078 Option-expiry week: planted 1.18, placebo -0.06</title><circle class="b ring" cx="912.5" cy="356.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="912.5" cy="298.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>079 Same-calendar-month seasonality: planted 1.76, placebo -0.03</title><circle class="b ring" cx="922.5" cy="354.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="922.5" cy="271.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>080 Front-running the monthly rebalance: planted 2.08, placebo 0.03</title><circle class="b ring" cx="932.6" cy="352.0" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="932.6" cy="256.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>081 Turnaround Tuesday: planted 1.33, placebo -0.03</title><circle class="b ring" cx="942.6" cy="354.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="942.6" cy="291.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>082 Month-end duration demand: planted 0.91, placebo 0.11</title><circle class="b ring" cx="952.6" cy="348.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="952.6" cy="310.9" r="4.5" stroke-width="1.5"/></g>
+<g><title>083 Inverse volatility: planted 0.94, placebo -0.02</title><circle class="b ring" cx="974.6" cy="354.4" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="974.6" cy="309.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>084 Equal risk contribution: planted 0.99, placebo -0.03</title><circle class="b ring" cx="984.6" cy="354.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="984.6" cy="307.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>085 Minimum variance with a cap: planted 0.52, placebo 0.06</title><circle class="b ring" cx="994.7" cy="350.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="994.7" cy="329.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>086 Hierarchical risk parity: planted 1.14, placebo 0.07</title><circle class="b ring" cx="1004.7" cy="350.3" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1004.7" cy="300.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>087 Maximum diversification: planted 1.25, placebo 0.05</title><circle class="b ring" cx="1014.7" cy="351.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1014.7" cy="295.2" r="4.5" stroke-width="1.5"/></g>
+<g><title>088 Risk parity with a trend filter: planted 0.65, placebo -0.24</title><circle class="b ring" cx="1024.7" cy="364.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1024.7" cy="323.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>089 Minimum expected shortfall: planted 0.95, placebo 0.00</title><circle class="b ring" cx="1034.7" cy="353.3" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1034.7" cy="309.3" r="4.5" stroke-width="1.5"/></g>
+<g><title>090 Adaptive asset allocation: planted 0.56, placebo 0.02</title><circle class="b ring" cx="1044.8" cy="352.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1044.8" cy="327.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>091 Mean-variance with heavy shrinkage: planted 0.90, placebo -0.09</title><circle class="b ring" cx="1054.8" cy="357.5" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1054.8" cy="311.5" r="4.5" stroke-width="1.5"/></g>
+<g><title>092 Funding carry across coins: planted 0.64, placebo 0.00</title><circle class="b ring" cx="1076.8" cy="353.3" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1076.8" cy="323.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>093 Bitcoin trend: planted 0.22, placebo -0.09</title><circle class="b ring" cx="1086.8" cy="357.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1086.8" cy="343.0" r="4.5" stroke-width="1.5"/></g>
+<g><title>094 Cross-sectional coin momentum: planted 1.43, placebo -0.03</title><circle class="b ring" cx="1096.8" cy="354.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1096.8" cy="286.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>095 ETH/BTC ratio reversion: planted 1.73, placebo -0.01</title><circle class="b ring" cx="1106.9" cy="353.9" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1106.9" cy="272.6" r="4.5" stroke-width="1.5"/></g>
+<g><title>096 Liquidation bounce: planted 2.42, placebo 0.03</title><circle class="b ring" cx="1116.9" cy="352.0" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1116.9" cy="240.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>097 Trend that refuses crowded funding: planted 1.10, placebo -0.00</title><circle class="b ring" cx="1126.9" cy="353.6" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1126.9" cy="302.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>098 Ridge regression on ranked signals: planted 0.60, placebo -0.07</title><circle class="b ring" cx="1148.9" cy="356.8" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1148.9" cy="325.4" r="4.5" stroke-width="1.5"/></g>
+<g><title>099 Online expert weighting: planted 0.94, placebo -0.07</title><circle class="b ring" cx="1159.0" cy="356.7" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1159.0" cy="309.8" r="4.5" stroke-width="1.5"/></g>
+<g><title>100 Hidden Markov market regimes: planted 0.06, placebo -0.08</title><circle class="b ring" cx="1169.0" cy="357.2" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1169.0" cy="350.7" r="4.5" stroke-width="1.5"/></g>
+<g><title>101 The committee: planted 0.81, placebo 0.07</title><circle class="b ring" cx="1179.0" cy="350.1" r="4.5" stroke-width="1.5"/><circle class="a ring" cx="1179.0" cy="315.9" r="4.5" stroke-width="1.5"/></g>
+</svg>

@@ -1,0 +1,12 @@
+name: Bug, leak or wrong number
+description: Something crashes, sees the future, or reports a number you can show is wrong
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: "Include the full command or a short script" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What you expected, description: "For wrong numbers, show how you worked out the right one" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Versions, placeholder: "quant101 1.0.0, Python 3.12, pandas 2.2" }

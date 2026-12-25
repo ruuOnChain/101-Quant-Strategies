@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: 101 Quant Strategies
+message: If you use this software in research, please cite it.
+type: software
+authors:
+  - name: RuuOnChain
+repository-code: https://github.com/ruuOnChain/101-Quant-Strategies
+license: MIT
+version: 1.0.0

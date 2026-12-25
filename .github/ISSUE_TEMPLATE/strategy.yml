@@ -1,0 +1,19 @@
+name: Strategy idea
+description: Propose number 102 or later
+labels: [strategy]
+body:
+  - type: textarea
+    attributes: { label: Edge, description: "Who is on the other side, and why do they keep paying?" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Rules, description: "In plain words. What is held, and when does it change?" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: How it fails }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Source of the idea, placeholder: "Paper, book, or your own" }
+  - type: checkboxes
+    attributes:
+      label: Will you write it?
+      options: [{ label: "Yes, I would like to open a pull request" }]

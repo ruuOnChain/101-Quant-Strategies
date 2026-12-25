@@ -1,0 +1,17 @@
+name: Real-data results
+description: Share an audit on your data, good or bad
+labels: [results]
+body:
+  - type: input
+    attributes: { label: Command, placeholder: "quant101 audit --source mine --start 2005-01-01" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Output table, render: text }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: About the data, description: "Vendor type, period, delisted stocks included? Please do not upload raw prices." }
+    validations: { required: true }
+  - type: checkboxes
+    attributes:
+      label: Tuning
+      options: [{ label: "I used the published defaults, or I say above what I changed" }]

@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant101"
+description = "101 quantitative trading strategies in one tested framework. Bring your own data and broker."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "RuuOnChain" }]
+keywords = ["quant", "trading-strategies", "backtesting", "algorithmic-trading", "quantitative-finance"]
+classifiers = [
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-xdist", "ruff>=0.5"]
+
+[project.scripts]
+quant101 = "quant101.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ruuOnChain/101-Quant-Strategies"
+
+[tool.setuptools.dynamic]
+version = { attr = "quant101.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+quant101 = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]

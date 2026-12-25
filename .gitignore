@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+# private work: your data, notes and unpublished strategies
+.local/
+data/
+*.parquet
+reports/
