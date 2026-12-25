@@ -74,7 +74,7 @@ def sessions_to_holiday(index: pd.DatetimeIndex) -> np.ndarray:
 
 def is_opex_week(index: pd.DatetimeIndex) -> np.ndarray:
     """True in the week containing the third Friday of the month."""
-    friday = index + pd.to_timedelta(4 - index.dayofweek, unit="D")
+    friday = index + pd.to_timedelta(4 - index.day_of_week, unit="D")
     return ((friday.day >= 15) & (friday.day <= 21)).astype(bool)
 
 

@@ -165,8 +165,8 @@ def synthetic_market(universe: str, years: float = 6, seed: int = 0, drift: floa
     night = shocks(0.3, 0.3 * (mu + d_level) + mu_night)
     day = shocks(0.7, 0.7 * (mu + d_level))
     if effect == "tuesday":  # depends on realised returns, so it is added in sequence
-        tue = np.flatnonzero(cal.dayofweek[1:] == 1) + 1
-        tue = tue[cal.dayofweek[tue - 1] == 0]
+        tue = np.flatnonzero(cal.day_of_week[1:] == 1) + 1
+        tue = tue[cal.day_of_week[tue - 1] == 0]
         day[tue] += strength * 0.35 * np.maximum(-(night + day)[tue - 1], 0)
     if effect == "month_end_rebalance":
         tot = night + day

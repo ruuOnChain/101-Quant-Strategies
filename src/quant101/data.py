@@ -227,8 +227,7 @@ def load_market(universe: str | Universe, source=None, start: str | None = None,
         warnings.warn(f"running without {len(absent)} of {len(absent) + len(frames)} symbols: "
                       f"{', '.join(absent[:8])}{' ...' if len(absent) > 8 else ''}", stacklevel=2)
     if not u.perp:
-        for f in frames.values():
-            f.drop(columns="funding", inplace=True)
+        frames = {s: f.drop(columns="funding") for s, f in frames.items()}
     # A session is a date on which at least half of the symbols alive at the time printed.
     prints = pd.DataFrame({s: pd.Series(1.0, f.index) for s, f in frames.items()}).sort_index()
     alive = prints.ffill().notna() & prints.bfill().notna()

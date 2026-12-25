@@ -28,7 +28,7 @@ def combine(results: Mapping[str, Result] | pd.DataFrame, method: str = "erc", l
     if method not in METHODS:
         raise ValueError(f"method must be one of {METHODS}")
     x = results if isinstance(results, pd.DataFrame) else excess_table(results)
-    ann = 365 if len(x) > 1 and (x.index.dayofweek >= 5).any() else 252
+    ann = 365 if len(x) > 1 and (x.index.day_of_week >= 5).any() else 252
     w = pd.DataFrame(np.nan, x.index, x.columns)
     v = x.to_numpy()
     for t in np.flatnonzero(starts_period(x.index, "M")):

@@ -15,5 +15,5 @@ from quant101.sdk import Market, Orders, flat, strategy, vol
 @strategy("seasonality", "spy", effect="tuesday", grid={"size": [0.0, 1.0]})
 def signal(m: Market, size: float = 0.5):
     weak = m.ret < -size * vol(m, 60) / np.sqrt(m.ann)
-    buy = weak.mul(np.asarray(m.index.dayofweek == 0), axis=0).astype(float)
+    buy = weak.mul(np.asarray(m.index.day_of_week == 0), axis=0).astype(float)
     return Orders(buy, flat(m))

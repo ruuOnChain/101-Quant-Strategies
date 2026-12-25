@@ -11,4 +11,4 @@ from quant101.sdk import Market, is_opex_week, on_sessions, strategy
 
 @strategy("seasonality", "spy", effect="opex", grid={"skip_monday": [True]})
 def signal(m: Market, skip_monday: bool = False):
-    return on_sessions(m, lambda d: is_opex_week(d) & ~(skip_monday & (d.dayofweek == 0)))
+    return on_sessions(m, lambda d: is_opex_week(d) & ~(skip_monday & (d.day_of_week == 0)))
